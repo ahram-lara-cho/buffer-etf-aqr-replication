@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local credentials and environment files
+.env
+.wrds_pass
+.pgpass
+
+# Local data: do not commit WRDS/CRSP-derived or proprietary files
+data/raw/*.csv
+!data/raw/README.md
+!data/raw/.gitkeep
+data/interim/*.csv
+!data/interim/README.md
+!data/interim/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+!outputs/README.md
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
